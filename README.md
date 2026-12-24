@@ -59,6 +59,6 @@ The mods are free. If one helped you, a coffee through Trakteer keeps us making 
 
 ## Disclaimer
 
-Patchpoint is fan-made and not affiliated with the original publishers or developers. Downloads are mod files only, no ROM included, use your own copy of the game. The mods are free, anyone who paid for one got scammed.
+Patchpoint is fan-made and not affiliated with the original publishers or developers. Downloads are mod files only, no ROM included, use your own copy of the game. The mods are free, anyone who paid for one got scammed. You may modify it, as long as you credit Patchpoint.
 
 — Patchpoint
